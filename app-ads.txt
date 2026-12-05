@@ -1,6 +1,9 @@
 # Google AdMob
 google.com, pub-3592894218295912, DIRECT, f08c47fec0942fa0
 
+# ironSource Ads
+ironsrc.com, 707919, DIRECT
+
 # Unity Ads (from the Unity Monetization dashboard)
 brightcom.com, 23120, RESELLER
 netmarvel.com, 1011828, RESELLER, ca3509163a633862
