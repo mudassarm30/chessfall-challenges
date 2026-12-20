@@ -48,6 +48,17 @@ window.cgBridge = {
     Storage.prototype.setItem = function (k, v) { set.call(this, k, v); if (this === localStorage) later(k); };
     Storage.prototype.removeItem = function (k) { remove.call(this, k); if (this === localStorage) later(k); };
   },
+  // CrazyGames' mute setting (game.settings.muteAudio), now and on change.
+  onMute(fn) {
+    try {
+      const game = window.CrazyGames.SDK.game;
+      const tell = () => fn(!!(game.settings && game.settings.muteAudio));
+      tell();
+      if (typeof game.addSettingsChangeListener === 'function') game.addSettingsChangeListener(tell);
+    } catch (e) {
+      console.warn('CrazyGames mute', e);
+    }
+  },
   call(name) {
     try {
       if (this.ready) window.CrazyGames.SDK.game[name]();
