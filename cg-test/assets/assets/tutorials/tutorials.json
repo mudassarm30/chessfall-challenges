@@ -1,0 +1,3291 @@
+{
+ "tutorials": [
+  {
+   "key": "basics",
+   "title": "How to play",
+   "section": "First steps",
+   "covers": [
+    "Basics"
+   ],
+   "levels": [
+    {
+     "id": 1,
+     "name": "basics 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 3
+      }
+     ],
+     "barrier": [],
+     "par": 4,
+     "solution": [
+      [4, 2, 3, 2],
+      [3, 2, 2, 3],
+      [2, 3, 1, 2],
+      [1, 2, 1, 1]
+     ],
+     "coach": "Tap your king, then the gold square. Collect every flag to win!",
+     "done": "Every flag taken - level won."
+    },
+    {
+     "id": 2,
+     "name": "basics 2",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 4
+      }
+     ],
+     "barrier": [],
+     "par": 2,
+     "solution": [
+      [4, 0, 0, 0],
+      [0, 0, 0, 4]
+     ],
+     "coach": "Every piece moves as in chess. A rook slides in straight lines - take both flags.",
+     "done": "Two moves. Fewer moves earn more stars."
+    }
+   ]
+  },
+  {
+   "key": "danger",
+   "title": "Black pieces",
+   "section": "First steps",
+   "covers": [
+    "Danger"
+   ],
+   "levels": [
+    {
+     "id": 3,
+     "name": "danger 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "bishop",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 0
+       }
+      }
+     ],
+     "flags": [
+      {
+       "row": 2,
+       "col": 2
+      },
+      {
+       "row": 4,
+       "col": 4
+      }
+     ],
+     "barrier": [],
+     "par": 5,
+     "solution": [
+      [4, 0, 0, 0],
+      [0, 0, 2, 0],
+      [2, 0, 2, 2],
+      [2, 2, 4, 2],
+      [4, 2, 4, 4]
+     ],
+     "coach": "Black pieces never move, but they guard squares (red). End a move there and your piece is taken. The bishop guards both flags: take it first by moving onto it.",
+     "done": "Take the guard, then the flag."
+    }
+   ]
+  },
+  {
+   "key": "falling",
+   "title": "The falling board",
+   "section": "First steps",
+   "covers": [
+    "Falling"
+   ],
+   "levels": [
+    {
+     "id": 4,
+     "name": "falling 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 8,
+     "fallSpeed": 40.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 7,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 2
+      },
+      {
+       "row": 3,
+       "col": 0
+      }
+     ],
+     "barrier": [],
+     "par": 3,
+     "solution": [
+      [7, 0, 3, 0],
+      [3, 0, 3, 2],
+      [3, 2, 0, 2]
+     ],
+     "coach": "The board is falling! Anything that drops off the bottom is lost. Keep climbing and grab the flags.",
+     "done": "On falling boards, hold the fast-fall button to speed things up."
+    }
+   ]
+  },
+  {
+   "key": "arrow",
+   "title": "Arrow",
+   "section": "Classic tiles",
+   "covers": [
+    "Arrow"
+   ],
+   "levels": [
+    {
+     "id": 5,
+     "name": "arrow 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "bishop",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      }
+     ],
+     "barrier": [],
+     "cells": [
+      {
+       "row": 2,
+       "col": 2,
+       "type": "ArrowTileUp"
+      }
+     ],
+     "par": 2,
+     "solution": [
+      [4, 0, 2, 2],
+      [1, 2, 0, 1]
+     ],
+     "coach": "A bishop only reaches squares of one colour. Stop on the arrow: it pushes you one square its way - onto the other colour."
+    }
+   ]
+  },
+  {
+   "key": "wormhole",
+   "title": "Wormhole",
+   "section": "Classic tiles",
+   "covers": [
+    "Wormhole"
+   ],
+   "levels": [
+    {
+     "id": 6,
+     "name": "wormhole 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 3
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 0
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 1
+      },
+      {
+       "row": 3,
+       "col": 0
+      },
+      {
+       "row": 3,
+       "col": 1
+      }
+     ],
+     "wormholes": [
+      {
+       "row": 2,
+       "col": 0,
+       "pairId": "A"
+      },
+      {
+       "row": 2,
+       "col": 4,
+       "pairId": "A"
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [4, 3, 2, 3],
+      [2, 3, 2, 4],
+      [2, 0, 0, 0]
+     ],
+     "coach": "Walls shut the flag in. Stop on a wormhole and you come out of its twin."
+    }
+   ]
+  },
+  {
+   "key": "transmute",
+   "title": "Transmutation",
+   "section": "Classic tiles",
+   "covers": [
+    "TransmutationTile"
+   ],
+   "levels": [
+    {
+     "id": 7,
+     "name": "transmute 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 1,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 0,
+       "col": 2
+      },
+      {
+       "row": 0,
+       "col": 3
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 3
+      },
+      {
+       "row": 2,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 2
+      },
+      {
+       "row": 2,
+       "col": 3
+      }
+     ],
+     "cells": [
+      {
+       "row": 4,
+       "col": 1,
+       "type": "TransmutationTile",
+       "allowedTargets": [
+        "knight"
+       ]
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [4, 2, 4, 1, "knight"],
+      [4, 1, 2, 0],
+      [2, 0, 1, 2]
+     ],
+     "coach": "The flag is walled in, but a knight jumps walls. Stop on the transmutation tile and choose the knight."
+    }
+   ]
+  },
+  {
+   "key": "sacrifice",
+   "title": "Sacrifice",
+   "section": "Classic tiles",
+   "covers": [
+    "SacrificeTile"
+   ],
+   "levels": [
+    {
+     "id": 8,
+     "name": "sacrifice 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 2
+      }
+     ],
+     "barrier": [],
+     "cells": [
+      {
+       "row": 2,
+       "col": 2,
+       "type": "SacrificeTile"
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [4, 2, 4, 3],
+      [4, 3, 0, 3],
+      [0, 3, 0, 2]
+     ],
+     "coach": "Any piece that stops on the red X is lost, and sliding pieces can't pass over it. Go around!"
+    }
+   ]
+  },
+  {
+   "key": "hourglass",
+   "title": "Hourglass",
+   "section": "Classic tiles",
+   "covers": [
+    "SlowTile"
+   ],
+   "levels": [
+    {
+     "id": 9,
+     "name": "hourglass 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 8,
+     "fallSpeed": 45.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 7,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 2
+      },
+      {
+       "row": 2,
+       "col": 2
+      },
+      {
+       "row": 4,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 6,
+       "col": 0
+      },
+      {
+       "row": 6,
+       "col": 1
+      },
+      {
+       "row": 6,
+       "col": 3
+      },
+      {
+       "row": 6,
+       "col": 4
+      }
+     ],
+     "cells": [
+      {
+       "row": 6,
+       "col": 2,
+       "type": "SlowTile",
+       "slowFactor": 0.5
+      }
+     ],
+     "par": 7,
+     "solution": [
+      [7, 2, 6, 2],
+      [6, 2, 5, 1],
+      [5, 1, 4, 2],
+      [4, 2, 3, 1],
+      [3, 1, 2, 2],
+      [2, 2, 1, 1],
+      [1, 1, 0, 2]
+     ],
+     "coach": "Stop on the hourglass and the falling board slows down for a few seconds."
+    }
+   ]
+  },
+  {
+   "key": "claim",
+   "title": "Claim",
+   "section": "Classic tiles",
+   "covers": [
+    "ClaimTile"
+   ],
+   "levels": [
+    {
+     "id": 10,
+     "name": "claim 1",
+     "boardWidth": 5,
+     "visibleRows": 6,
+     "totalRows": 6,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 5,
+        "col": 4
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 3
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 0,
+       "col": 2
+      },
+      {
+       "row": 0,
+       "col": 3
+      },
+      {
+       "row": 0,
+       "col": 4
+      },
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 4
+      },
+      {
+       "row": 2,
+       "col": 0
+      },
+      {
+       "row": 2,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 2
+      },
+      {
+       "row": 2,
+       "col": 3
+      },
+      {
+       "row": 2,
+       "col": 4
+      }
+     ],
+     "cells": [
+      {
+       "row": 5,
+       "col": 1,
+       "type": "ClaimTile"
+      }
+     ],
+     "par": 1,
+     "solution": [
+      [5, 4, 5, 1]
+     ],
+     "coach": "Stop on the claim tile to collect every flag on screen - even ones behind walls."
+    }
+   ]
+  },
+  {
+   "key": "gate",
+   "title": "Plates and gates",
+   "section": "Board elements",
+   "covers": [
+    "Gate",
+    "PressurePlate"
+   ],
+   "levels": [
+    {
+     "id": 11,
+     "name": "gate 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 1
+       }
+      },
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 3
+      },
+      {
+       "row": 1,
+       "col": 4
+      }
+     ],
+     "cells": [
+      {
+       "row": 1,
+       "col": 2,
+       "type": "Gate",
+       "group": 1
+      },
+      {
+       "row": 4,
+       "col": 0,
+       "type": "PressurePlate",
+       "group": 1
+      }
+     ],
+     "par": 2,
+     "solution": [
+      [4, 1, 4, 0],
+      [4, 2, 0, 2]
+     ],
+     "coach": "The gate stays shut until a piece stands on the plate of its colour. Put your king on the plate, then send the rook through."
+    }
+   ]
+  },
+  {
+   "key": "conveyor",
+   "title": "Conveyor",
+   "section": "Board elements",
+   "covers": [
+    "Conveyor"
+   ],
+   "levels": [
+    {
+     "id": 12,
+     "name": "conveyor 1",
+     "boardWidth": 5,
+     "visibleRows": 4,
+     "totalRows": 4,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 4
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 3
+      },
+      {
+       "row": 1,
+       "col": 4
+      }
+     ],
+     "cells": [
+      {
+       "row": 0,
+       "col": 0,
+       "type": "Conveyor",
+       "direction": "right"
+      },
+      {
+       "row": 0,
+       "col": 1,
+       "type": "Conveyor",
+       "direction": "right"
+      },
+      {
+       "row": 0,
+       "col": 2,
+       "type": "Conveyor",
+       "direction": "right"
+      },
+      {
+       "row": 0,
+       "col": 3,
+       "type": "Conveyor",
+       "direction": "right"
+      }
+     ],
+     "par": 4,
+     "solution": [
+      [3, 0, 2, 0],
+      [2, 0, 1, 0],
+      [1, 0, 0, 1],
+      [0, 2, 0, 3]
+     ],
+     "coach": "After every move, a conveyor carries whatever stands on it one square along. Ride it to the flag!"
+    }
+   ]
+  },
+  {
+   "key": "ice",
+   "title": "Ice",
+   "section": "Board elements",
+   "covers": [
+    "Ice"
+   ],
+   "levels": [
+    {
+     "id": 13,
+     "name": "ice 1",
+     "boardWidth": 5,
+     "visibleRows": 3,
+     "totalRows": 3,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 4
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 0
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 3
+      }
+     ],
+     "cells": [
+      {
+       "row": 0,
+       "col": 1,
+       "type": "Ice"
+      },
+      {
+       "row": 0,
+       "col": 2,
+       "type": "Ice"
+      },
+      {
+       "row": 0,
+       "col": 3,
+       "type": "Ice"
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [2, 4, 1, 4],
+      [1, 4, 0, 3],
+      [0, 3, 0, 2]
+     ],
+     "coach": "A piece that stops on ice keeps sliding the same way. Step onto the ice and slide to the flag. (Knights don't slip.)"
+    }
+   ]
+  },
+  {
+   "key": "cracked",
+   "title": "Cracked floor",
+   "section": "Board elements",
+   "covers": [
+    "CrackedFloor"
+   ],
+   "levels": [
+    {
+     "id": 14,
+     "name": "cracked 1",
+     "boardWidth": 3,
+     "visibleRows": 3,
+     "totalRows": 3,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 1
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 0
+      },
+      {
+       "row": 2,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 2
+      }
+     ],
+     "cells": [
+      {
+       "row": 1,
+       "col": 1,
+       "type": "CrackedFloor"
+      }
+     ],
+     "par": 5,
+     "solution": [
+      [2, 1, 2, 0],
+      [2, 0, 2, 1],
+      [2, 1, 2, 2],
+      [2, 2, 1, 1],
+      [1, 1, 0, 1]
+     ],
+     "coach": "Cracked floor holds once: when you leave it, it falls into a hole. Take the flags down here first, then cross."
+    }
+   ]
+  },
+  {
+   "key": "mirror",
+   "title": "Mirror",
+   "section": "Board elements",
+   "covers": [
+    "Mirror"
+   ],
+   "levels": [
+    {
+     "id": 15,
+     "name": "mirror 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 4
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 3
+      },
+      {
+       "row": 1,
+       "col": 4
+      },
+      {
+       "row": 2,
+       "col": 1
+      },
+      {
+       "row": 3,
+       "col": 1
+      },
+      {
+       "row": 4,
+       "col": 1
+      }
+     ],
+     "cells": [
+      {
+       "row": 0,
+       "col": 0,
+       "type": "Mirror",
+       "orientation": "/"
+      }
+     ],
+     "par": 1,
+     "solution": [
+      [4, 0, 0, 4]
+     ],
+     "coach": "Mirrors bend straight lines - your rook's path and enemy attacks alike. Send the rook up into the mirror."
+    }
+   ]
+  },
+  {
+   "key": "tower",
+   "title": "Watchtower",
+   "section": "Board elements",
+   "covers": [
+    "Watchtower"
+   ],
+   "levels": [
+    {
+     "id": 16,
+     "name": "tower 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 1
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 2,
+       "col": 2
+      }
+     ],
+     "barrier": [],
+     "cells": [
+      {
+       "row": 0,
+       "col": 2,
+       "type": "Watchtower",
+       "direction": "down"
+      }
+     ],
+     "par": 2,
+     "solution": [
+      [4, 1, 3, 1],
+      [3, 1, 2, 2]
+     ],
+     "coach": "The watchtower attacks the line it faces and turns clockwise after every move. Step in once it looks away."
+    }
+   ]
+  },
+  {
+   "key": "keg",
+   "title": "Powder keg",
+   "section": "Board elements",
+   "covers": [
+    "PowderKeg"
+   ],
+   "levels": [
+    {
+     "id": 17,
+     "name": "keg 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 3
+      },
+      {
+       "row": 1,
+       "col": 4
+      }
+     ],
+     "cells": [
+      {
+       "row": 2,
+       "col": 2,
+       "type": "PowderKeg",
+       "fuse": 2
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [4, 0, 4, 1],
+      [4, 1, 4, 2],
+      [4, 2, 0, 2]
+     ],
+     "coach": "A powder keg counts down each move and then blows up everything around it, walls too. Stay clear of the blast, then go through."
+    }
+   ]
+  },
+  {
+   "key": "shield",
+   "title": "Shield",
+   "section": "Board elements",
+   "covers": [
+    "Shield"
+   ],
+   "levels": [
+    {
+     "id": 18,
+     "name": "shield 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 4
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 2,
+        "col": 0
+       }
+      }
+     ],
+     "flags": [
+      {
+       "row": 0,
+       "col": 3
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 4
+      }
+     ],
+     "cells": [
+      {
+       "row": 3,
+       "col": 4,
+       "type": "Shield"
+      }
+     ],
+     "par": 4,
+     "solution": [
+      [4, 4, 3, 4],
+      [3, 4, 2, 3],
+      [2, 3, 1, 3],
+      [1, 3, 0, 3]
+     ],
+     "coach": "The rook guards the whole row you must cross. Pick up the shield first: the next attack breaks the shield instead of taking you."
+    }
+   ]
+  },
+  {
+   "key": "echo",
+   "title": "Echo twin",
+   "section": "Board elements",
+   "covers": [
+    "Echo"
+   ],
+   "levels": [
+    {
+     "id": 19,
+     "name": "echo 1",
+     "boardWidth": 5,
+     "visibleRows": 4,
+     "totalRows": 4,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 0
+       }
+      },
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 3
+       },
+       "echo": true
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 3
+      }
+     ],
+     "barrier": [],
+     "par": 1,
+     "solution": [
+      [3, 0, 0, 0]
+     ],
+     "coach": "The pale rook is an echo twin: it copies every move of your rook. One move, two flags!"
+    }
+   ]
+  },
+  {
+   "key": "recruit",
+   "title": "Recruit",
+   "section": "Board elements",
+   "covers": [
+    "Recruit"
+   ],
+   "levels": [
+    {
+     "id": 20,
+     "name": "recruit 1",
+     "boardWidth": 4,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 1
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 3,
+        "col": 0
+       },
+       "recruit": true
+      }
+     ],
+     "flags": [
+      {
+       "row": 0,
+       "col": 0
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 1
+      }
+     ],
+     "par": 2,
+     "solution": [
+      [4, 1, 3, 0],
+      [3, 0, 0, 0]
+     ],
+     "coach": "A black piece with a banner joins you when you take it - and your piece stays put. Recruit the rook, then use it."
+    }
+   ]
+  },
+  {
+   "key": "royal",
+   "title": "Royal king",
+   "section": "Chess rules",
+   "covers": [
+    "Check"
+   ],
+   "levels": [
+    {
+     "id": 21,
+     "name": "royal 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 2,
+        "col": 1
+       }
+      }
+     ],
+     "flags": [
+      {
+       "row": 0,
+       "col": 2
+      }
+     ],
+     "barrier": [],
+     "chess": true,
+     "par": 4,
+     "solution": [
+      [4, 2, 3, 2],
+      [3, 2, 2, 1],
+      [2, 1, 1, 1],
+      [1, 1, 0, 2]
+     ],
+     "coach": "Your king is royal now: it may never stand on an attacked square, so those moves aren't offered. Nothing guards the rook - take it."
+    }
+   ]
+  },
+  {
+   "key": "castling",
+   "title": "Castling",
+   "section": "Chess rules",
+   "covers": [
+    "Castling"
+   ],
+   "levels": [
+    {
+     "id": 22,
+     "name": "castling 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      },
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 4
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 3
+      },
+      {
+       "row": 4,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 4
+      },
+      {
+       "row": 2,
+       "col": 0
+      },
+      {
+       "row": 2,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 2
+      },
+      {
+       "row": 2,
+       "col": 4
+      },
+      {
+       "row": 3,
+       "col": 0
+      },
+      {
+       "row": 3,
+       "col": 1
+      },
+      {
+       "row": 3,
+       "col": 2
+      },
+      {
+       "row": 3,
+       "col": 4
+      }
+     ],
+     "chess": true,
+     "par": 2,
+     "solution": [
+      [4, 4, 4, 2],
+      [4, 3, 0, 3]
+     ],
+     "coach": "A king and rook that haven't moved can castle: tap the king, then the square two steps towards the rook. The rook jumps beside it."
+    }
+   ]
+  },
+  {
+   "key": "pawns",
+   "title": "Pawn power",
+   "section": "Chess rules",
+   "covers": [
+    "PawnRules"
+   ],
+   "levels": [
+    {
+     "id": 23,
+     "name": "pawns 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "pawn",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 0
+      }
+     ],
+     "barrier": [],
+     "chess": true,
+     "par": 4,
+     "solution": [
+      [4, 2, 2, 2],
+      [2, 2, 1, 2],
+      [1, 2, 0, 2, "queen"],
+      [0, 2, 0, 0]
+     ],
+     "coach": "A pawn's first move may be two squares. On the top row it promotes to any piece you choose."
+    }
+   ]
+  },
+  {
+   "key": "patrol",
+   "title": "Patrol guard",
+   "section": "The Clockwork Citadel",
+   "covers": [
+    "Patrol"
+   ],
+   "levels": [
+    {
+     "id": 24,
+     "name": "patrol 1",
+     "boardWidth": 5,
+     "visibleRows": 6,
+     "totalRows": 6,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 5,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 2,
+        "col": 1
+       },
+       "patrol": [
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ],
+     "flags": [
+      {
+       "row": 0,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 0,
+       "col": 3
+      },
+      {
+       "row": 0,
+       "col": 4
+      },
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 3
+      },
+      {
+       "row": 1,
+       "col": 4
+      },
+      {
+       "row": 2,
+       "col": 0
+      },
+      {
+       "row": 2,
+       "col": 4
+      },
+      {
+       "row": 3,
+       "col": 0
+      },
+      {
+       "row": 3,
+       "col": 1
+      },
+      {
+       "row": 3,
+       "col": 3
+      },
+      {
+       "row": 3,
+       "col": 4
+      },
+      {
+       "row": 4,
+       "col": 3
+      },
+      {
+       "row": 4,
+       "col": 4
+      },
+      {
+       "row": 5,
+       "col": 0
+      },
+      {
+       "row": 5,
+       "col": 1
+      },
+      {
+       "row": 5,
+       "col": 3
+      },
+      {
+       "row": 5,
+       "col": 4
+      }
+     ],
+     "par": 6,
+     "solution": [
+      [5, 2, 4, 2],
+      [4, 2, 4, 1],
+      [4, 1, 3, 2],
+      [3, 2, 2, 2],
+      [2, 2, 1, 2],
+      [1, 2, 0, 2]
+     ],
+     "coach": "The guard walks its dotted route one step after every move; the ring shows its next step. Step aside, let it pass, then cross."
+    }
+   ]
+  },
+  {
+   "key": "melting",
+   "title": "Melting wall",
+   "section": "The Clockwork Citadel",
+   "covers": [
+    "DecayingBarrier"
+   ],
+   "levels": [
+    {
+     "id": 25,
+     "name": "melting 1",
+     "boardWidth": 3,
+     "visibleRows": 4,
+     "totalRows": 4,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 1
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 2
+      }
+     ],
+     "cells": [
+      {
+       "row": 1,
+       "col": 1,
+       "type": "DecayingBarrier",
+       "counter": 2
+      }
+     ],
+     "par": 4,
+     "solution": [
+      [3, 1, 2, 0],
+      [2, 0, 2, 1],
+      [2, 1, 1, 1],
+      [1, 1, 0, 1]
+     ],
+     "coach": "A melting wall counts down after every move and is gone at zero. Wait for it, then walk through."
+    }
+   ]
+  },
+  {
+   "key": "cement",
+   "title": "Hardening floor",
+   "section": "The Clockwork Citadel",
+   "covers": [
+    "HardeningFloor"
+   ],
+   "levels": [
+    {
+     "id": 26,
+     "name": "cement 1",
+     "boardWidth": 3,
+     "visibleRows": 3,
+     "totalRows": 3,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 1
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 0
+      },
+      {
+       "row": 2,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 2
+      },
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 2
+      }
+     ],
+     "cells": [
+      {
+       "row": 1,
+       "col": 1,
+       "type": "HardeningFloor"
+      }
+     ],
+     "par": 5,
+     "solution": [
+      [2, 1, 2, 0],
+      [2, 0, 2, 1],
+      [2, 1, 2, 2],
+      [2, 2, 1, 1],
+      [1, 1, 0, 1]
+     ],
+     "coach": "Wet cement: when a piece leaves it, it sets into a wall. Take the flags down here first."
+    }
+   ]
+  },
+  {
+   "key": "steel",
+   "title": "Steel wall",
+   "section": "The Clockwork Citadel",
+   "covers": [
+    "Steel"
+   ],
+   "levels": [
+    {
+     "id": 27,
+     "name": "steel 1",
+     "boardWidth": 3,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 1
+      }
+     ],
+     "cells": [
+      {
+       "row": 1,
+       "col": 0,
+       "type": "Steel"
+      },
+      {
+       "row": 1,
+       "col": 2,
+       "type": "Steel"
+      },
+      {
+       "row": 2,
+       "col": 1,
+       "type": "PowderKeg",
+       "fuse": 1
+      }
+     ],
+     "par": 2,
+     "solution": [
+      [4, 0, 4, 1],
+      [4, 1, 0, 1]
+     ],
+     "coach": "Steel walls survive any blast; plain walls don't. Keep out of the keg's reach and let it blow a way through."
+    }
+   ]
+  },
+  {
+   "key": "escort",
+   "title": "Escort",
+   "section": "The Clockwork Citadel",
+   "covers": [
+    "Escort"
+   ],
+   "levels": [
+    {
+     "id": 28,
+     "name": "escort 1",
+     "boardWidth": 3,
+     "visibleRows": 3,
+     "totalRows": 3,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 0
+       }
+      },
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 2
+       },
+       "courier": true
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 2,
+       "exit": true
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 1
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [2, 2, 1, 2],
+      [1, 2, 0, 2],
+      [2, 0, 0, 0]
+     ],
+     "coach": "Your king carries the parcel. Only it may enter the green exit - and losing it loses the level."
+    }
+   ]
+  },
+  {
+   "key": "regicide",
+   "title": "Take the king",
+   "section": "The Clockwork Citadel",
+   "covers": [
+    "Regicide"
+   ],
+   "levels": [
+    {
+     "id": 29,
+     "name": "regicide 1",
+     "boardWidth": 3,
+     "visibleRows": 3,
+     "totalRows": 3,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 0
+       },
+       "target": true
+      }
+     ],
+     "flags": [
+      {
+       "row": 2,
+       "col": 0
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 1
+      }
+     ],
+     "par": 1,
+     "solution": [
+      [2, 2, 2, 0]
+     ],
+     "coach": "Capture the crowned black king to win at once, whatever flags are left."
+    }
+   ]
+  },
+  {
+   "key": "fog",
+   "title": "Fog",
+   "section": "The Shifting Maze",
+   "covers": [
+    "Fog"
+   ],
+   "levels": [
+    {
+     "id": 30,
+     "name": "fog 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 1
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 2,
+        "col": 4
+       }
+      }
+     ],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      }
+     ],
+     "barrier": [],
+     "cells": [
+      {
+       "row": 2,
+       "col": 0,
+       "type": "Fog"
+      },
+      {
+       "row": 2,
+       "col": 1,
+       "type": "Fog"
+      },
+      {
+       "row": 2,
+       "col": 2,
+       "type": "Fog"
+      }
+     ],
+     "par": 4,
+     "solution": [
+      [4, 1, 3, 0],
+      [3, 0, 2, 0],
+      [2, 0, 1, 0],
+      [1, 0, 0, 1]
+     ],
+     "coach": "The rook guards the whole row - except in fog: black can't see into it, so a piece standing there is safe."
+    }
+   ]
+  },
+  {
+   "key": "sweep",
+   "title": "Clean sweep",
+   "section": "The Shifting Maze",
+   "covers": [
+    "Sweep"
+   ],
+   "levels": [
+    {
+     "id": 31,
+     "name": "sweep 1",
+     "boardWidth": 3,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "bishop",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 2
+       }
+      },
+      {
+       "type": "knight",
+       "color": "black",
+       "location": {
+        "row": 2,
+        "col": 0
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "sweep": true,
+     "par": 4,
+     "solution": [
+      [4, 0, 4, 2],
+      [4, 2, 0, 2],
+      [0, 2, 0, 0],
+      [0, 0, 2, 0]
+     ],
+     "coach": "Clean sweep: take every black piece to win. The bishop guards the knight, so take it first."
+    }
+   ]
+  },
+  {
+   "key": "key",
+   "title": "Key and lock",
+   "section": "The Shifting Maze",
+   "covers": [
+    "Key",
+    "Lock"
+   ],
+   "levels": [
+    {
+     "id": 32,
+     "name": "key 1",
+     "boardWidth": 3,
+     "visibleRows": 3,
+     "totalRows": 3,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 1
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      }
+     ],
+     "barrier": [
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 2
+      }
+     ],
+     "cells": [
+      {
+       "row": 1,
+       "col": 1,
+       "type": "Lock",
+       "color": 1
+      },
+      {
+       "row": 2,
+       "col": 0,
+       "type": "Key",
+       "color": 1
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [2, 1, 2, 0],
+      [2, 0, 1, 1],
+      [1, 1, 0, 1]
+     ],
+     "coach": "The lock is a wall that opens for the piece carrying its key. Pick up the key, then move into the lock."
+    }
+   ]
+  },
+  {
+   "key": "portal",
+   "title": "Portal",
+   "section": "The Shifting Maze",
+   "covers": [
+    "Portal"
+   ],
+   "levels": [
+    {
+     "id": 33,
+     "name": "portal 1",
+     "boardWidth": 3,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 2
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 1,
+       "col": 1
+      },
+      {
+       "row": 2,
+       "col": 1
+      },
+      {
+       "row": 3,
+       "col": 0
+      },
+      {
+       "row": 3,
+       "col": 1
+      }
+     ],
+     "cells": [
+      {
+       "row": 2,
+       "col": 0,
+       "type": "Portal",
+       "pair": 1
+      },
+      {
+       "row": 2,
+       "col": 2,
+       "type": "Portal",
+       "pair": 1
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [4, 2, 0, 2],
+      [0, 2, 2, 2],
+      [2, 0, 0, 0]
+     ],
+     "coach": "End a move on a portal and you come out of its twin, if that end is free. Portals last."
+    }
+   ]
+  },
+  {
+   "key": "hill",
+   "title": "Hills",
+   "section": "The Shifting Maze",
+   "covers": [
+    "Hill"
+   ],
+   "levels": [
+    {
+     "id": 34,
+     "name": "hill 1",
+     "boardWidth": 3,
+     "visibleRows": 4,
+     "totalRows": 4,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 0
+       }
+      },
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [],
+     "barrier": [],
+     "cells": [
+      {
+       "row": 1,
+       "col": 0,
+       "type": "Hill"
+      },
+      {
+       "row": 1,
+       "col": 2,
+       "type": "Hill"
+      }
+     ],
+     "par": 3,
+     "solution": [
+      [3, 2, 2, 1],
+      [2, 1, 1, 2],
+      [3, 0, 1, 0]
+     ],
+     "coach": "Hold every hill with your pieces at the end of a move to win."
+    }
+   ]
+  },
+  {
+   "key": "copycat",
+   "title": "Copycat",
+   "section": "The Shifting Maze",
+   "covers": [
+    "Copycat"
+   ],
+   "levels": [
+    {
+     "id": 35,
+     "name": "copycat 1",
+     "boardWidth": 4,
+     "visibleRows": 4,
+     "totalRows": 4,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 1,
+        "col": 1
+       },
+       "copycat": true
+      }
+     ],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 2
+      },
+      {
+       "row": 0,
+       "col": 3
+      }
+     ],
+     "par": 2,
+     "solution": [
+      [3, 2, 3, 1],
+      [3, 1, 0, 1]
+     ],
+     "coach": "The pink guard copies each move you make, if its own piece can move that way. Step sideways and it steps aside too - out of your way!"
+    }
+   ]
+  },
+  {
+   "key": "room",
+   "title": "Turning room",
+   "section": "The Shifting Maze",
+   "covers": [
+    "Pivot"
+   ],
+   "levels": [
+    {
+     "id": 36,
+     "name": "room 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [],
+     "flags": [
+      {
+       "row": 2,
+       "col": 4
+      }
+     ],
+     "barrier": [
+      {
+       "row": 0,
+       "col": 0
+      },
+      {
+       "row": 0,
+       "col": 1
+      },
+      {
+       "row": 0,
+       "col": 2
+      },
+      {
+       "row": 0,
+       "col": 3
+      },
+      {
+       "row": 0,
+       "col": 4
+      },
+      {
+       "row": 1,
+       "col": 0
+      },
+      {
+       "row": 1,
+       "col": 4
+      },
+      {
+       "row": 2,
+       "col": 3
+      },
+      {
+       "row": 3,
+       "col": 0
+      },
+      {
+       "row": 3,
+       "col": 4
+      },
+      {
+       "row": 4,
+       "col": 0
+      },
+      {
+       "row": 4,
+       "col": 1
+      },
+      {
+       "row": 4,
+       "col": 2
+      },
+      {
+       "row": 4,
+       "col": 3
+      },
+      {
+       "row": 4,
+       "col": 4
+      }
+     ],
+     "cells": [
+      {
+       "row": 2,
+       "col": 2,
+       "type": "Pivot"
+      }
+     ],
+     "par": 2,
+     "solution": [
+      [2, 0, 2, 2],
+      [2, 2, 2, 4]
+     ],
+     "coach": "While a piece stands on the gear, the room around it turns a quarter clockwise after every move - walls too."
+    }
+   ]
+  },
+  {
+   "key": "survive",
+   "title": "Last stand",
+   "section": "The Shifting Maze",
+   "covers": [
+    "Survive"
+   ],
+   "levels": [
+    {
+     "id": 37,
+     "name": "survive 1",
+     "boardWidth": 4,
+     "visibleRows": 4,
+     "totalRows": 4,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 1
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 1,
+        "col": 0
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "survive": 3,
+     "par": 3,
+     "solution": [
+      [3, 1, 2, 1],
+      [2, 1, 1, 0],
+      [1, 0, 0, 0]
+     ],
+     "coach": "No flags here: just keep a piece alive for the number of moves shown."
+    }
+   ]
+  },
+  {
+   "key": "hunter",
+   "title": "Hunter",
+   "section": "The Hunt",
+   "covers": [
+    "Hunter"
+   ],
+   "levels": [
+    {
+     "id": 38,
+     "name": "hunter 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 4
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "knight",
+       "color": "black",
+       "location": {
+        "row": 2,
+        "col": 0
+       },
+       "hunter": true
+      }
+     ],
+     "flags": [
+      {
+       "row": 0,
+       "col": 2
+      }
+     ],
+     "barrier": [],
+     "par": 2,
+     "solution": [
+      [4, 4, 4, 2],
+      [4, 2, 0, 2]
+     ],
+     "coach": "The red-eyed hunter moves after you: towards your nearest piece, onto a square you don't attack. Keep out of its reach."
+    }
+   ]
+  },
+  {
+   "key": "wanted",
+   "title": "Wanted",
+   "section": "The Hunt",
+   "covers": [
+    "Wanted"
+   ],
+   "levels": [
+    {
+     "id": 39,
+     "name": "wanted 1",
+     "boardWidth": 3,
+     "visibleRows": 3,
+     "totalRows": 3,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "knight",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 0
+       },
+       "wanted": true
+      }
+     ],
+     "flags": [
+      {
+       "row": 2,
+       "col": 0
+      }
+     ],
+     "barrier": [],
+     "par": 2,
+     "solution": [
+      [2, 2, 2, 0],
+      [2, 0, 0, 0]
+     ],
+     "coach": "Take the starred piece as well as every flag to win."
+    }
+   ]
+  },
+  {
+   "key": "keepall",
+   "title": "Keep both",
+   "section": "The Hunt",
+   "covers": [
+    "KeepAll"
+   ],
+   "levels": [
+    {
+     "id": 40,
+     "name": "keepall 1",
+     "boardWidth": 4,
+     "visibleRows": 4,
+     "totalRows": 4,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 0
+       }
+      },
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 3
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "bishop",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 3
+       }
+      }
+     ],
+     "flags": [
+      {
+       "row": 0,
+       "col": 1
+      }
+     ],
+     "barrier": [],
+     "keepAll": true,
+     "par": 2,
+     "solution": [
+      [3, 0, 3, 1],
+      [3, 1, 0, 1]
+     ],
+     "coach": "Lose either of your pieces and the level is lost. The bishop is aiming at your rook - move it first!"
+    }
+   ]
+  },
+  {
+   "key": "boss",
+   "title": "Boss",
+   "section": "The Colossi",
+   "covers": [
+    "Boss"
+   ],
+   "levels": [
+    {
+     "id": 41,
+     "name": "boss 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "knight",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 1
+       },
+       "boss": 2,
+       "wanted": true
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "par": 2,
+     "solution": [
+      [3, 0, 1, 1],
+      [3, 0, 1, 1]
+     ],
+     "coach": "A giant stands on 2x2 squares and attacks from all four. Move onto it to strike: it loses a heart and your piece stays put."
+    }
+   ]
+  },
+  {
+   "key": "duel",
+   "title": "Duel",
+   "section": "Duels and variants",
+   "covers": [
+    "Duel"
+   ],
+   "levels": [
+    {
+     "id": 42,
+     "name": "duel 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 2
+       }
+      },
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 2
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "elements": true,
+     "duel": true,
+     "moveLimit": 2,
+     "solution": [
+      [4, 0, 0, 0]
+     ],
+     "coach": "Real chess: black moves too. Win by checkmate - attack the black king so it has no escape."
+    }
+   ]
+  },
+  {
+   "key": "atomic",
+   "title": "Atomic",
+   "section": "Duels and variants",
+   "covers": [
+    "Variant:atomic"
+   ],
+   "levels": [
+    {
+     "id": 43,
+     "name": "atomic 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      },
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 2
+       }
+      },
+      {
+       "type": "knight",
+       "color": "black",
+       "location": {
+        "row": 1,
+        "col": 2
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "elements": true,
+     "duel": true,
+     "variant": "atomic",
+     "moveLimit": 2,
+     "solution": [
+      [4, 2, 1, 2]
+     ],
+     "coach": "Atomic chess: a capture explodes, removing every piece around it (not pawns). Blow up the black king!"
+    }
+   ]
+  },
+  {
+   "key": "koth",
+   "title": "King of the hill",
+   "section": "Duels and variants",
+   "covers": [
+    "Variant:koth"
+   ],
+   "levels": [
+    {
+     "id": 44,
+     "name": "koth 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 3,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 0
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "cells": [
+      {
+       "row": 2,
+       "col": 2,
+       "type": "Hill"
+      }
+     ],
+     "elements": true,
+     "duel": true,
+     "variant": "koth",
+     "moveLimit": 2,
+     "solution": [
+      [3, 2, 2, 2]
+     ],
+     "coach": "King of the hill: get your king onto a hill square and you win."
+    }
+   ]
+  },
+  {
+   "key": "threecheck",
+   "title": "Check counting",
+   "section": "Duels and variants",
+   "covers": [
+    "Variant:threecheck"
+   ],
+   "levels": [
+    {
+     "id": 45,
+     "name": "threecheck 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      },
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 4
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 2
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "elements": true,
+     "duel": true,
+     "variant": "threecheck",
+     "checks": [
+      1,
+      3
+     ],
+     "moveLimit": 2,
+     "solution": [
+      [4, 0, 4, 2]
+     ],
+     "coach": "Every check you give counts. Reach the number of checks shown and you win - here, just one."
+    }
+   ]
+  },
+  {
+   "key": "crazyhouse",
+   "title": "Crazyhouse",
+   "section": "Duels and variants",
+   "covers": [
+    "Variant:crazyhouse"
+   ],
+   "levels": [
+    {
+     "id": 46,
+     "name": "crazyhouse 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 3
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 0
+       }
+      },
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 1
+       }
+      },
+      {
+       "type": "pawn",
+       "color": "black",
+       "location": {
+        "row": 1,
+        "col": 0
+       }
+      },
+      {
+       "type": "bishop",
+       "color": "black",
+       "location": {
+        "row": 1,
+        "col": 1
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "elements": true,
+     "duel": true,
+     "variant": "crazyhouse",
+     "hands": {
+      "white": "N",
+      "black": ""
+     },
+     "moveLimit": 2,
+     "solution": [
+      [-1, -1, 1, 2, "knight"]
+     ],
+     "coach": "Pieces you capture join your hand. Tap the knight in the hand bar, then drop it where it checkmates."
+    }
+   ]
+  },
+  {
+   "key": "antichess",
+   "title": "Antichess",
+   "section": "Duels and variants",
+   "covers": [
+    "Variant:antichess"
+   ],
+   "levels": [
+    {
+     "id": 47,
+     "name": "antichess 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 0
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "rook",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 2
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "elements": true,
+     "duel": true,
+     "variant": "antichess",
+     "moveLimit": 2,
+     "solution": [
+      [4, 0, 4, 2]
+     ],
+     "coach": "Antichess: lose all your pieces to win. Captures are forced - give black your rook."
+    }
+   ]
+  },
+  {
+   "key": "racing",
+   "title": "Racing kings",
+   "section": "Duels and variants",
+   "covers": [
+    "Variant:racing"
+   ],
+   "levels": [
+    {
+     "id": 48,
+     "name": "racing 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "king",
+       "color": "white",
+       "location": {
+        "row": 1,
+        "col": 2
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 4,
+        "col": 4
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "elements": true,
+     "duel": true,
+     "variant": "racing",
+     "moveLimit": 2,
+     "solution": [
+      [1, 2, 0, 1]
+     ],
+     "coach": "Racing kings: no checks allowed. Be first to bring your king to the top row."
+    }
+   ]
+  },
+  {
+   "key": "horde",
+   "title": "The horde",
+   "section": "Duels and variants",
+   "covers": [
+    "Variant:horde"
+   ],
+   "levels": [
+    {
+     "id": 49,
+     "name": "horde 1",
+     "boardWidth": 5,
+     "visibleRows": 5,
+     "totalRows": 5,
+     "fallSpeed": 0.0,
+     "player": [
+      {
+       "type": "pawn",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 0
+       }
+      },
+      {
+       "type": "pawn",
+       "color": "white",
+       "location": {
+        "row": 2,
+        "col": 1
+       }
+      },
+      {
+       "type": "rook",
+       "color": "white",
+       "location": {
+        "row": 4,
+        "col": 4
+       }
+      }
+     ],
+     "opponent": [
+      {
+       "type": "king",
+       "color": "black",
+       "location": {
+        "row": 0,
+        "col": 0
+       }
+      }
+     ],
+     "flags": [],
+     "barrier": [],
+     "elements": true,
+     "duel": true,
+     "variant": "horde",
+     "moveLimit": 2,
+     "solution": [
+      [4, 4, 0, 4]
+     ],
+     "coach": "The horde: you have no king, only pawns and a few pieces. Checkmate black before it takes them all."
+    }
+   ]
+  }
+ ]
+}

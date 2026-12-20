@@ -1,0 +1,3955 @@
+{
+ "challenges": [
+  {
+   "id": 1,
+   "date": "2026-10-28",
+   "world": 7,
+   "worldTitle": "Variant Kingdoms",
+   "level": 12,
+   "name": "Coolant Leak",
+   "slug": "coolant_leak",
+   "par": 2,
+   "difficulty": 50,
+   "falling": false,
+   "goal": "Atomic chess: blow up the black king within 4 moves",
+   "teaser": "White to play: Atomic chess: blow up the black king within 4 moves. Can you find it?",
+   "levelJson": {
+    "id": 12,
+    "name": "Coolant Leak",
+    "boardWidth": 7,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 2,
+    "player": [
+     {
+      "type": "bishop",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 6
+      }
+     },
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 0
+      }
+     },
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 0
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 2
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 4
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 6
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 4
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 5
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 1,
+      "col": 5,
+      "type": "Portal",
+      "pair": 1
+     },
+     {
+      "row": 2,
+      "col": 2,
+      "type": "Portal",
+      "pair": 1
+     }
+    ],
+    "duel": true,
+    "variant": "atomic",
+    "moveLimit": 4,
+    "elements": true,
+    "solution": [
+     [
+      5,
+      0,
+      4,
+      0
+     ],
+     [
+      4,
+      0,
+      1,
+      3
+     ]
+    ],
+    "difficulty": 50,
+    "puzzle": "m1HuU"
+   }
+  },
+  {
+   "id": 2,
+   "date": "2026-10-29",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 94,
+   "name": "Low Cloud",
+   "slug": "low_cloud",
+   "par": 2,
+   "difficulty": 50,
+   "falling": false,
+   "goal": "checkmate within 4 moves - black defends",
+   "teaser": "White to play: checkmate within 4 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 94,
+    "name": "Low Cloud",
+    "boardWidth": 7,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 2,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 6
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 2
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 2
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 6
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 0
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 2
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 6
+      },
+      "home": true
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 4
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 1,
+      "col": 5,
+      "type": "Fog"
+     }
+    ],
+    "duel": true,
+    "moveLimit": 4,
+    "elements": true,
+    "solution": [
+     [
+      4,
+      6,
+      2,
+      6
+     ],
+     [
+      2,
+      6,
+      1,
+      5
+     ]
+    ],
+    "difficulty": 50,
+    "puzzle": "mIVW1"
+   }
+  },
+  {
+   "id": 3,
+   "date": "2026-10-30",
+   "world": 3,
+   "worldTitle": "The Clockwork Citadel",
+   "level": 28,
+   "name": "Rook Relay",
+   "slug": "rook_relay",
+   "par": 9,
+   "difficulty": 48,
+   "falling": false,
+   "goal": "take both flags",
+   "teaser": "Goal: take both flags. Can you do it in 9 moves?",
+   "levelJson": {
+    "id": 28,
+    "name": "Rook Relay",
+    "boardWidth": 6,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 9,
+    "player": [
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 2,
+       "col": 5
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 0
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 2
+      }
+     }
+    ],
+    "flags": [
+     {
+      "row": 1,
+      "col": 0
+     },
+     {
+      "row": 4,
+      "col": 3
+     }
+    ],
+    "barrier": [
+     {
+      "row": 0,
+      "col": 1
+     },
+     {
+      "row": 0,
+      "col": 3
+     },
+     {
+      "row": 0,
+      "col": 4
+     },
+     {
+      "row": 0,
+      "col": 5
+     },
+     {
+      "row": 1,
+      "col": 5
+     },
+     {
+      "row": 2,
+      "col": 0
+     },
+     {
+      "row": 2,
+      "col": 1
+     },
+     {
+      "row": 2,
+      "col": 3
+     },
+     {
+      "row": 3,
+      "col": 0
+     },
+     {
+      "row": 3,
+      "col": 3
+     },
+     {
+      "row": 4,
+      "col": 0
+     },
+     {
+      "row": 4,
+      "col": 1
+     },
+     {
+      "row": 5,
+      "col": 0
+     },
+     {
+      "row": 5,
+      "col": 1
+     },
+     {
+      "row": 5,
+      "col": 2
+     },
+     {
+      "row": 5,
+      "col": 3
+     },
+     {
+      "row": 5,
+      "col": 4
+     }
+    ],
+    "cells": [
+     {
+      "row": 1,
+      "col": 2,
+      "type": "Ice"
+     },
+     {
+      "row": 1,
+      "col": 3,
+      "type": "HardeningFloor"
+     },
+     {
+      "row": 1,
+      "col": 4,
+      "type": "HardeningFloor"
+     },
+     {
+      "row": 2,
+      "col": 5,
+      "type": "HardeningFloor"
+     },
+     {
+      "row": 3,
+      "col": 4,
+      "type": "HardeningFloor"
+     },
+     {
+      "row": 4,
+      "col": 4,
+      "type": "Ice"
+     },
+     {
+      "row": 4,
+      "col": 5,
+      "type": "Ice"
+     }
+    ],
+    "elements": true,
+    "solution": [
+     [
+      2,
+      5,
+      2,
+      4
+     ],
+     [
+      2,
+      4,
+      4,
+      4
+     ],
+     [
+      4,
+      4,
+      4,
+      3
+     ],
+     [
+      4,
+      3,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      4,
+      4
+     ],
+     [
+      4,
+      5,
+      3,
+      5
+     ],
+     [
+      3,
+      5,
+      3,
+      4
+     ],
+     [
+      3,
+      4,
+      1,
+      4
+     ],
+     [
+      1,
+      4,
+      1,
+      0
+     ]
+    ],
+    "difficulty": 48
+   }
+  },
+  {
+   "id": 4,
+   "date": "2026-10-28",
+   "world": 1,
+   "worldTitle": "Chessfall Academy",
+   "level": 128,
+   "name": "Fuse Stairway",
+   "slug": "fuse_stairway",
+   "par": 15,
+   "difficulty": 73,
+   "falling": true,
+   "goal": "take both flags",
+   "teaser": "Goal: take both flags - while the board falls. Can you do it in 15 moves?",
+   "levelJson": {
+    "id": 128,
+    "name": "Fuse Stairway",
+    "boardWidth": 6,
+    "visibleRows": 6,
+    "totalRows": 8,
+    "fallSpeed": 11.0,
+    "par": 15,
+    "difficulty": 73,
+    "player": [
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 1
+      }
+     },
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 4
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 3
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 0
+      }
+     }
+    ],
+    "flags": [
+     {
+      "row": 0,
+      "col": 0
+     },
+     {
+      "row": 0,
+      "col": 5
+     }
+    ],
+    "barrier": [
+     {
+      "row": 0,
+      "col": 1
+     },
+     {
+      "row": 0,
+      "col": 4
+     },
+     {
+      "row": 1,
+      "col": 0
+     },
+     {
+      "row": 1,
+      "col": 5
+     },
+     {
+      "row": 3,
+      "col": 0
+     },
+     {
+      "row": 3,
+      "col": 1
+     },
+     {
+      "row": 4,
+      "col": 5
+     },
+     {
+      "row": 5,
+      "col": 0
+     },
+     {
+      "row": 5,
+      "col": 1
+     },
+     {
+      "row": 5,
+      "col": 2
+     },
+     {
+      "row": 5,
+      "col": 3
+     },
+     {
+      "row": 5,
+      "col": 5
+     },
+     {
+      "row": 6,
+      "col": 0
+     },
+     {
+      "row": 6,
+      "col": 5
+     },
+     {
+      "row": 7,
+      "col": 0
+     },
+     {
+      "row": 7,
+      "col": 1
+     },
+     {
+      "row": 7,
+      "col": 2
+     },
+     {
+      "row": 7,
+      "col": 3
+     },
+     {
+      "row": 7,
+      "col": 4
+     },
+     {
+      "row": 7,
+      "col": 5
+     }
+    ],
+    "cells": [
+     {
+      "row": 2,
+      "col": 3,
+      "type": "Conveyor",
+      "direction": "left"
+     },
+     {
+      "row": 2,
+      "col": 4,
+      "type": "Conveyor",
+      "direction": "left"
+     },
+     {
+      "row": 3,
+      "col": 4,
+      "type": "Watchtower",
+      "direction": "left"
+     },
+     {
+      "row": 3,
+      "col": 5,
+      "type": "ArrowTileUp"
+     },
+     {
+      "row": 4,
+      "col": 3,
+      "type": "PowderKeg",
+      "fuse": 9
+     },
+     {
+      "row": 4,
+      "col": 4,
+      "type": "SlowTile",
+      "slowFactor": 0.5
+     }
+    ],
+    "chess": true,
+    "solution": [
+     [
+      6,
+      4,
+      6,
+      2
+     ],
+     [
+      6,
+      3,
+      6,
+      4
+     ],
+     [
+      6,
+      4,
+      4,
+      4
+     ],
+     [
+      4,
+      4,
+      3,
+      4
+     ],
+     [
+      6,
+      2,
+      6,
+      3
+     ],
+     [
+      3,
+      4,
+      3,
+      3
+     ],
+     [
+      6,
+      3,
+      5,
+      4
+     ],
+     [
+      5,
+      4,
+      4,
+      4
+     ],
+     [
+      4,
+      4,
+      3,
+      5
+     ],
+     [
+      2,
+      5,
+      1,
+      4
+     ],
+     [
+      1,
+      4,
+      0,
+      5
+     ],
+     [
+      0,
+      5,
+      1,
+      4
+     ],
+     [
+      1,
+      4,
+      2,
+      3
+     ],
+     [
+      2,
+      2,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "date": "2026-10-28",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 140,
+   "name": "Armageddon",
+   "slug": "armageddon",
+   "par": 4,
+   "difficulty": 66,
+   "falling": false,
+   "goal": "checkmate within 6 moves - black defends",
+   "teaser": "White to play: checkmate within 6 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 140,
+    "name": "Armageddon",
+    "boardWidth": 6,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 0,
+       "col": 4
+      }
+     },
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 3
+      },
+      "home": true
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 4
+      },
+      "home": true
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 4
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 1
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 0,
+      "col": 4,
+      "type": "Shield"
+     },
+     {
+      "row": 2,
+      "col": 0,
+      "type": "DecayingBarrier",
+      "counter": 2
+     },
+     {
+      "row": 2,
+      "col": 1,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 3,
+      "col": 3,
+      "type": "Shield"
+     },
+     {
+      "row": 3,
+      "col": 4,
+      "type": "PowderKeg",
+      "fuse": 5
+     },
+     {
+      "row": 4,
+      "col": 4,
+      "type": "PowderKeg",
+      "fuse": 2
+     }
+    ],
+    "duel": true,
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      0,
+      4,
+      1,
+      5
+     ],
+     [
+      0,
+      5,
+      0,
+      2
+     ],
+     [
+      1,
+      5,
+      0,
+      4
+     ],
+     [
+      0,
+      4,
+      3,
+      4
+     ]
+    ],
+    "difficulty": 66,
+    "puzzle": "0gFr6"
+   }
+  },
+  {
+   "id": 6,
+   "date": "2026-11-15",
+   "world": 10,
+   "worldTitle": "The Ascension",
+   "level": 107,
+   "name": "Golden Age",
+   "slug": "golden_age",
+   "par": 10,
+   "difficulty": 48,
+   "falling": false,
+   "goal": "take the crowned king",
+   "teaser": "Goal: take the crowned king. Can you do it in 10 moves?",
+   "levelJson": {
+    "id": 107,
+    "name": "Golden Age",
+    "boardWidth": 6,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 10,
+    "player": [
+     {
+      "type": "knight",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 3
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 0
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 0
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 3
+      },
+      "target": true
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 4
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 5
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 0
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 4
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 1
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 5
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 3,
+      "col": 4,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 4,
+      "col": 2,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 5,
+      "col": 2,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 5,
+      "col": 4,
+      "type": "CrackedFloor"
+     }
+    ],
+    "elements": true,
+    "chess": true,
+    "solution": [
+     [
+      3,
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      1,
+      2,
+      0
+     ],
+     [
+      2,
+      0,
+      4,
+      1
+     ],
+     [
+      4,
+      1,
+      3,
+      3
+     ],
+     [
+      3,
+      3,
+      5,
+      2
+     ],
+     [
+      5,
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      1,
+      5,
+      0
+     ],
+     [
+      5,
+      0,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      3,
+      4
+     ],
+     [
+      3,
+      4,
+      1,
+      3
+     ]
+    ],
+    "difficulty": 48,
+    "puzzle": "xavgD"
+   }
+  },
+  {
+   "id": 7,
+   "date": "2026-11-16",
+   "world": 4,
+   "worldTitle": "The Shifting Maze",
+   "level": 35,
+   "name": "Rook Gates",
+   "slug": "rook_gates",
+   "par": 11,
+   "difficulty": 51,
+   "falling": false,
+   "goal": "take the flag",
+   "teaser": "Goal: take the flag. Can you do it in 11 moves?",
+   "levelJson": {
+    "id": 35,
+    "name": "Rook Gates",
+    "boardWidth": 7,
+    "visibleRows": 8,
+    "totalRows": 8,
+    "fallSpeed": 0.0,
+    "par": 11,
+    "player": [
+     {
+      "type": "knight",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 3
+      }
+     },
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 0
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 2
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 4
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 5,
+       "col": 2
+      }
+     },
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 5,
+       "col": 4
+      }
+     }
+    ],
+    "flags": [
+     {
+      "row": 0,
+      "col": 4
+     }
+    ],
+    "barrier": [
+     {
+      "row": 0,
+      "col": 0
+     },
+     {
+      "row": 0,
+      "col": 1
+     },
+     {
+      "row": 0,
+      "col": 2
+     },
+     {
+      "row": 0,
+      "col": 3
+     },
+     {
+      "row": 0,
+      "col": 5
+     },
+     {
+      "row": 0,
+      "col": 6
+     },
+     {
+      "row": 1,
+      "col": 0
+     },
+     {
+      "row": 1,
+      "col": 2
+     },
+     {
+      "row": 1,
+      "col": 4
+     },
+     {
+      "row": 1,
+      "col": 5
+     },
+     {
+      "row": 1,
+      "col": 6
+     },
+     {
+      "row": 2,
+      "col": 0
+     },
+     {
+      "row": 2,
+      "col": 2
+     },
+     {
+      "row": 2,
+      "col": 3
+     },
+     {
+      "row": 2,
+      "col": 4
+     },
+     {
+      "row": 2,
+      "col": 5
+     },
+     {
+      "row": 2,
+      "col": 6
+     },
+     {
+      "row": 3,
+      "col": 0
+     },
+     {
+      "row": 3,
+      "col": 1
+     },
+     {
+      "row": 3,
+      "col": 4
+     },
+     {
+      "row": 3,
+      "col": 5
+     },
+     {
+      "row": 3,
+      "col": 6
+     },
+     {
+      "row": 4,
+      "col": 0
+     },
+     {
+      "row": 4,
+      "col": 6
+     },
+     {
+      "row": 5,
+      "col": 0
+     },
+     {
+      "row": 5,
+      "col": 6
+     },
+     {
+      "row": 6,
+      "col": 3
+     },
+     {
+      "row": 6,
+      "col": 6
+     },
+     {
+      "row": 7,
+      "col": 0
+     },
+     {
+      "row": 7,
+      "col": 1
+     },
+     {
+      "row": 7,
+      "col": 2
+     },
+     {
+      "row": 7,
+      "col": 3
+     },
+     {
+      "row": 7,
+      "col": 4
+     },
+     {
+      "row": 7,
+      "col": 5
+     },
+     {
+      "row": 7,
+      "col": 6
+     }
+    ],
+    "cells": [
+     {
+      "row": 3,
+      "col": 3,
+      "type": "Pivot"
+     }
+    ],
+    "elements": true,
+    "solution": [
+     [
+      6,
+      0,
+      6,
+      1
+     ],
+     [
+      6,
+      1,
+      6,
+      0
+     ],
+     [
+      6,
+      0,
+      6,
+      1
+     ],
+     [
+      3,
+      3,
+      5,
+      4
+     ],
+     [
+      6,
+      1,
+      5,
+      2
+     ],
+     [
+      5,
+      2,
+      5,
+      3
+     ],
+     [
+      5,
+      3,
+      3,
+      3
+     ],
+     [
+      3,
+      3,
+      5,
+      3
+     ],
+     [
+      5,
+      3,
+      3,
+      3
+     ],
+     [
+      3,
+      3,
+      1,
+      3
+     ],
+     [
+      1,
+      3,
+      0,
+      4
+     ]
+    ],
+    "difficulty": 51
+   }
+  },
+  {
+   "id": 8,
+   "date": "2026-11-23",
+   "world": 7,
+   "worldTitle": "Variant Kingdoms",
+   "level": 56,
+   "name": "Squall Line",
+   "slug": "squall_line",
+   "par": 4,
+   "difficulty": 50,
+   "falling": false,
+   "goal": "Check counting: give the checks within 6 moves",
+   "teaser": "White to play: Check counting: give the checks within 6 moves. Can you find it?",
+   "levelJson": {
+    "id": 56,
+    "name": "Squall Line",
+    "boardWidth": 7,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "bishop",
+      "color": "white",
+      "location": {
+       "row": 2,
+       "col": 5
+      }
+     },
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 5
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 0
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 6
+      }
+     },
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 4
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 2,
+      "col": 5,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 4,
+      "col": 5,
+      "type": "ArrowTileUp"
+     }
+    ],
+    "duel": true,
+    "variant": "threecheck",
+    "checks": [
+     3,
+     3
+    ],
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      2,
+      5,
+      1,
+      6
+     ],
+     [
+      5,
+      5,
+      4,
+      4
+     ],
+     [
+      4,
+      4,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      4
+     ]
+    ],
+    "difficulty": 50,
+    "puzzle": "sVKAO"
+   }
+  },
+  {
+   "id": 9,
+   "date": "2026-11-30",
+   "world": 1,
+   "worldTitle": "Chessfall Academy",
+   "level": 123,
+   "name": "Envoy's Portal",
+   "slug": "envoy_s_portal",
+   "par": 12,
+   "difficulty": 51,
+   "falling": false,
+   "goal": "take all 3 flags",
+   "teaser": "Goal: take all 3 flags. Can you do it in 12 moves?",
+   "levelJson": {
+    "id": 123,
+    "name": "Envoy's Portal",
+    "boardWidth": 6,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 12,
+    "difficulty": 51,
+    "player": [
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 2
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 4
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 3
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 5
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 1
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 2
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 5
+      },
+      "recruit": true
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 4
+      }
+     }
+    ],
+    "flags": [
+     {
+      "row": 0,
+      "col": 2
+     },
+     {
+      "row": 0,
+      "col": 5
+     },
+     {
+      "row": 4,
+      "col": 5
+     }
+    ],
+    "barrier": [
+     {
+      "row": 1,
+      "col": 1
+     },
+     {
+      "row": 1,
+      "col": 2
+     },
+     {
+      "row": 1,
+      "col": 4
+     },
+     {
+      "row": 2,
+      "col": 0
+     },
+     {
+      "row": 2,
+      "col": 1
+     },
+     {
+      "row": 2,
+      "col": 2
+     },
+     {
+      "row": 2,
+      "col": 3
+     },
+     {
+      "row": 2,
+      "col": 4
+     },
+     {
+      "row": 2,
+      "col": 5
+     },
+     {
+      "row": 4,
+      "col": 0
+     }
+    ],
+    "wormholes": [
+     {
+      "row": 0,
+      "col": 0,
+      "pairId": "A"
+     },
+     {
+      "row": 1,
+      "col": 0,
+      "pairId": "B"
+     },
+     {
+      "row": 5,
+      "col": 1,
+      "pairId": "B"
+     },
+     {
+      "row": 5,
+      "col": 5,
+      "pairId": "A"
+     }
+    ],
+    "cells": [
+     {
+      "row": 3,
+      "col": 0,
+      "type": "Shield"
+     },
+     {
+      "row": 4,
+      "col": 3,
+      "type": "CrackedFloor"
+     }
+    ],
+    "chess": true,
+    "solution": [
+     [
+      5,
+      2,
+      4,
+      1
+     ],
+     [
+      4,
+      1,
+      3,
+      0
+     ],
+     [
+      3,
+      0,
+      3,
+      1
+     ],
+     [
+      3,
+      1,
+      3,
+      2
+     ],
+     [
+      3,
+      2,
+      4,
+      3
+     ],
+     [
+      4,
+      3,
+      4,
+      4
+     ],
+     [
+      4,
+      4,
+      3,
+      5
+     ],
+     [
+      3,
+      5,
+      4,
+      5
+     ],
+     [
+      4,
+      5,
+      5,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      2,
+      0,
+      4
+     ],
+     [
+      0,
+      4,
+      0,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "date": "2026-12-07",
+   "world": 3,
+   "worldTitle": "The Clockwork Citadel",
+   "level": 137,
+   "name": "Climbing Armour",
+   "slug": "climbing_armour",
+   "par": 14,
+   "difficulty": 67,
+   "falling": true,
+   "goal": "take the flag",
+   "teaser": "Goal: take the flag - while the board falls. Can you do it in 14 moves?",
+   "levelJson": {
+    "id": 137,
+    "name": "Climbing Armour",
+    "boardWidth": 7,
+    "visibleRows": 5,
+    "totalRows": 13,
+    "fallSpeed": 24.0,
+    "par": 14,
+    "player": [
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 10,
+       "col": 3
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 7,
+       "col": 1
+      },
+      "patrol": [
+       [
+        7,
+        1
+       ],
+       [
+        6,
+        1
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        6,
+        1
+       ]
+      ]
+     }
+    ],
+    "flags": [
+     {
+      "row": 0,
+      "col": 3
+     }
+    ],
+    "barrier": [
+     {
+      "row": 0,
+      "col": 0
+     },
+     {
+      "row": 0,
+      "col": 1
+     },
+     {
+      "row": 0,
+      "col": 2
+     },
+     {
+      "row": 0,
+      "col": 4
+     },
+     {
+      "row": 0,
+      "col": 5
+     },
+     {
+      "row": 0,
+      "col": 6
+     },
+     {
+      "row": 1,
+      "col": 0
+     },
+     {
+      "row": 1,
+      "col": 1
+     },
+     {
+      "row": 1,
+      "col": 2
+     },
+     {
+      "row": 1,
+      "col": 4
+     },
+     {
+      "row": 1,
+      "col": 5
+     },
+     {
+      "row": 1,
+      "col": 6
+     },
+     {
+      "row": 2,
+      "col": 0
+     },
+     {
+      "row": 2,
+      "col": 1
+     },
+     {
+      "row": 2,
+      "col": 2
+     },
+     {
+      "row": 2,
+      "col": 4
+     },
+     {
+      "row": 2,
+      "col": 5
+     },
+     {
+      "row": 2,
+      "col": 6
+     },
+     {
+      "row": 3,
+      "col": 0
+     },
+     {
+      "row": 3,
+      "col": 1
+     },
+     {
+      "row": 3,
+      "col": 2
+     },
+     {
+      "row": 3,
+      "col": 4
+     },
+     {
+      "row": 3,
+      "col": 5
+     },
+     {
+      "row": 3,
+      "col": 6
+     },
+     {
+      "row": 4,
+      "col": 0
+     },
+     {
+      "row": 4,
+      "col": 1
+     },
+     {
+      "row": 4,
+      "col": 2
+     },
+     {
+      "row": 4,
+      "col": 4
+     },
+     {
+      "row": 4,
+      "col": 5
+     },
+     {
+      "row": 4,
+      "col": 6
+     },
+     {
+      "row": 5,
+      "col": 0
+     },
+     {
+      "row": 5,
+      "col": 2
+     },
+     {
+      "row": 5,
+      "col": 4
+     },
+     {
+      "row": 5,
+      "col": 5
+     },
+     {
+      "row": 5,
+      "col": 6
+     },
+     {
+      "row": 6,
+      "col": 0
+     },
+     {
+      "row": 6,
+      "col": 2
+     },
+     {
+      "row": 6,
+      "col": 4
+     },
+     {
+      "row": 6,
+      "col": 5
+     },
+     {
+      "row": 6,
+      "col": 6
+     },
+     {
+      "row": 7,
+      "col": 0
+     },
+     {
+      "row": 7,
+      "col": 2
+     },
+     {
+      "row": 7,
+      "col": 4
+     },
+     {
+      "row": 7,
+      "col": 5
+     },
+     {
+      "row": 7,
+      "col": 6
+     },
+     {
+      "row": 8,
+      "col": 0
+     },
+     {
+      "row": 8,
+      "col": 1
+     },
+     {
+      "row": 8,
+      "col": 2
+     },
+     {
+      "row": 8,
+      "col": 4
+     },
+     {
+      "row": 8,
+      "col": 5
+     },
+     {
+      "row": 8,
+      "col": 6
+     },
+     {
+      "row": 9,
+      "col": 0
+     },
+     {
+      "row": 9,
+      "col": 4
+     },
+     {
+      "row": 9,
+      "col": 5
+     },
+     {
+      "row": 9,
+      "col": 6
+     },
+     {
+      "row": 10,
+      "col": 0
+     },
+     {
+      "row": 10,
+      "col": 1
+     },
+     {
+      "row": 10,
+      "col": 2
+     },
+     {
+      "row": 10,
+      "col": 4
+     },
+     {
+      "row": 10,
+      "col": 5
+     },
+     {
+      "row": 10,
+      "col": 6
+     },
+     {
+      "row": 11,
+      "col": 0
+     },
+     {
+      "row": 11,
+      "col": 1
+     },
+     {
+      "row": 11,
+      "col": 2
+     },
+     {
+      "row": 11,
+      "col": 3
+     },
+     {
+      "row": 11,
+      "col": 4
+     },
+     {
+      "row": 11,
+      "col": 5
+     },
+     {
+      "row": 11,
+      "col": 6
+     },
+     {
+      "row": 12,
+      "col": 0
+     },
+     {
+      "row": 12,
+      "col": 1
+     },
+     {
+      "row": 12,
+      "col": 2
+     },
+     {
+      "row": 12,
+      "col": 3
+     },
+     {
+      "row": 12,
+      "col": 4
+     },
+     {
+      "row": 12,
+      "col": 5
+     },
+     {
+      "row": 12,
+      "col": 6
+     }
+    ],
+    "cells": [
+     {
+      "row": 4,
+      "col": 3,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 5,
+      "col": 3,
+      "type": "DecayingBarrier",
+      "counter": 8
+     },
+     {
+      "row": 6,
+      "col": 3,
+      "type": "HardeningFloor"
+     },
+     {
+      "row": 8,
+      "col": 3,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 9,
+      "col": 1,
+      "type": "Shield"
+     },
+     {
+      "row": 9,
+      "col": 3,
+      "type": "CrackedFloor"
+     }
+    ],
+    "elements": true,
+    "solution": [
+     [
+      10,
+      3,
+      9,
+      3
+     ],
+     [
+      9,
+      3,
+      10,
+      3
+     ],
+     [
+      10,
+      3,
+      9,
+      2
+     ],
+     [
+      9,
+      2,
+      9,
+      1
+     ],
+     [
+      9,
+      1,
+      9,
+      2
+     ],
+     [
+      9,
+      2,
+      8,
+      3
+     ],
+     [
+      8,
+      3,
+      7,
+      3
+     ],
+     [
+      7,
+      3,
+      6,
+      3
+     ],
+     [
+      6,
+      3,
+      5,
+      3
+     ],
+     [
+      5,
+      3,
+      4,
+      3
+     ],
+     [
+      4,
+      3,
+      3,
+      3
+     ],
+     [
+      3,
+      3,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      1,
+      3
+     ],
+     [
+      1,
+      3,
+      0,
+      3
+     ]
+    ],
+    "difficulty": 67
+   }
+  },
+  {
+   "id": 11,
+   "date": "2026-12-11",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 73,
+   "name": "Kaboom",
+   "slug": "kaboom",
+   "par": 2,
+   "difficulty": 37,
+   "falling": false,
+   "goal": "checkmate within 4 moves - black defends",
+   "teaser": "White to play: checkmate within 4 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 73,
+    "name": "Kaboom",
+    "boardWidth": 6,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 2,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 0,
+       "col": 3
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 2
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 4
+      }
+     },
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 4
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 4
+      },
+      "home": true
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 5
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [
+     {
+      "row": 0,
+      "col": 1
+     },
+     {
+      "row": 5,
+      "col": 3
+     }
+    ],
+    "cells": [
+     {
+      "row": 1,
+      "col": 2,
+      "type": "PowderKeg",
+      "fuse": 3
+     },
+     {
+      "row": 1,
+      "col": 5,
+      "type": "PowderKeg",
+      "fuse": 5
+     }
+    ],
+    "duel": true,
+    "moveLimit": 4,
+    "elements": true,
+    "solution": [
+     [
+      0,
+      3,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      0,
+      3
+     ]
+    ],
+    "difficulty": 37,
+    "puzzle": "5rxuV"
+   }
+  },
+  {
+   "id": 12,
+   "date": "2026-12-11",
+   "world": 10,
+   "worldTitle": "The Ascension",
+   "level": 117,
+   "name": "Sovereign",
+   "slug": "sovereign",
+   "par": 4,
+   "difficulty": 62,
+   "falling": false,
+   "goal": "checkmate within 6 moves - black defends",
+   "teaser": "White to play: checkmate within 6 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 117,
+    "name": "Sovereign",
+    "boardWidth": 7,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 2,
+       "col": 4
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 6
+      }
+     },
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 6
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 5
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 6
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [
+     {
+      "row": 0,
+      "col": 6
+     }
+    ],
+    "cells": [
+     {
+      "row": 0,
+      "col": 3,
+      "type": "PowderKeg",
+      "fuse": 1
+     },
+     {
+      "row": 2,
+      "col": 3,
+      "type": "PowderKeg",
+      "fuse": 4
+     },
+     {
+      "row": 5,
+      "col": 6,
+      "type": "PowderKeg",
+      "fuse": 4
+     }
+    ],
+    "duel": true,
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      6,
+      6,
+      5,
+      5
+     ],
+     [
+      2,
+      4,
+      1,
+      4
+     ],
+     [
+      5,
+      5,
+      4,
+      4
+     ],
+     [
+      4,
+      6,
+      3,
+      5
+     ]
+    ],
+    "difficulty": 62,
+    "puzzle": "NHEyz"
+   }
+  },
+  {
+   "id": 13,
+   "date": "2026-12-11",
+   "world": 10,
+   "worldTitle": "The Ascension",
+   "level": 68,
+   "name": "High Noon Duel",
+   "slug": "high_noon_duel",
+   "par": 4,
+   "difficulty": 63,
+   "falling": false,
+   "goal": "checkmate within 6 moves - black defends",
+   "teaser": "White to play: checkmate within 6 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 68,
+    "name": "High Noon Duel",
+    "boardWidth": 7,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 4
+      }
+     },
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 3
+      }
+     },
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 6
+      }
+     },
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 5
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 2
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 6
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 6
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 3,
+      "col": 5,
+      "type": "PowderKeg",
+      "fuse": 5
+     }
+    ],
+    "duel": true,
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      6,
+      5,
+      6,
+      2
+     ],
+     [
+      6,
+      2,
+      1,
+      2
+     ],
+     [
+      3,
+      4,
+      3,
+      3
+     ],
+     [
+      1,
+      2,
+      0,
+      2
+     ]
+    ],
+    "difficulty": 63,
+    "puzzle": "H4EEI"
+   }
+  },
+  {
+   "id": 14,
+   "date": "2026-12-16",
+   "world": 10,
+   "worldTitle": "The Ascension",
+   "level": 16,
+   "name": "Net and Trident",
+   "slug": "net_and_trident",
+   "par": 3,
+   "difficulty": 56,
+   "falling": false,
+   "goal": "checkmate within 5 moves - black defends",
+   "teaser": "White to play: checkmate within 5 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 16,
+    "name": "Net and Trident",
+    "boardWidth": 6,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 3,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 2,
+       "col": 2
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 3
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 5
+      },
+      "home": true
+     }
+    ],
+    "opponent": [
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 0
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 1
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     },
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 1
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 5
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 0,
+      "col": 1,
+      "type": "Shield"
+     },
+     {
+      "row": 5,
+      "col": 5,
+      "type": "Shield"
+     }
+    ],
+    "duel": true,
+    "moveLimit": 5,
+    "elements": true,
+    "solution": [
+     [
+      2,
+      2,
+      5,
+      5
+     ],
+     [
+      5,
+      5,
+      2,
+      2
+     ],
+     [
+      2,
+      2,
+      1,
+      2
+     ]
+    ],
+    "difficulty": 56,
+    "puzzle": "t6Nyi"
+   }
+  },
+  {
+   "id": 15,
+   "date": "2026-12-17",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 8,
+   "name": "Cut and Thrust",
+   "slug": "cut_and_thrust",
+   "par": 4,
+   "difficulty": 58,
+   "falling": false,
+   "goal": "checkmate within 6 moves - black defends",
+   "teaser": "White to play: checkmate within 6 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 8,
+    "name": "Cut and Thrust",
+    "boardWidth": 7,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 3
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 2
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 2
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 2
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 6
+      },
+      "home": true
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 6,
+       "col": 1
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "duel": true,
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      4,
+      3,
+      1,
+      6
+     ],
+     [
+      6,
+      2,
+      4,
+      0
+     ],
+     [
+      4,
+      0,
+      2,
+      2
+     ],
+     [
+      1,
+      6,
+      1,
+      3
+     ]
+    ],
+    "difficulty": 58,
+    "puzzle": "urAgu"
+   }
+  },
+  {
+   "id": 16,
+   "date": "2026-12-18",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 128,
+   "name": "Pinball",
+   "slug": "pinball",
+   "par": 3,
+   "difficulty": 58,
+   "falling": false,
+   "goal": "checkmate within 5 moves - black defends",
+   "teaser": "White to play: checkmate within 5 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 128,
+    "name": "Pinball",
+    "boardWidth": 7,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 3,
+    "player": [
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 1,
+       "col": 5
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 1,
+       "col": 6
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 2
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 2
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 6
+      }
+     },
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 0
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 4
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "black",
+      "location": {
+       "row": 5,
+       "col": 4
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 0,
+      "col": 5,
+      "type": "Ice"
+     },
+     {
+      "row": 3,
+      "col": 1,
+      "type": "ArrowTileLeft"
+     }
+    ],
+    "duel": true,
+    "moveLimit": 5,
+    "elements": true,
+    "solution": [
+     [
+      1,
+      5,
+      1,
+      2
+     ],
+     [
+      4,
+      2,
+      3,
+      3
+     ],
+     [
+      1,
+      6,
+      0,
+      6,
+      "queen"
+     ]
+    ],
+    "difficulty": 58,
+    "puzzle": "4arQ7"
+   }
+  },
+  {
+   "id": 17,
+   "date": "2026-12-19",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 149,
+   "name": "Endgame Duel",
+   "slug": "endgame_duel",
+   "par": 4,
+   "difficulty": 65,
+   "falling": false,
+   "goal": "checkmate within 6 moves - black defends",
+   "teaser": "White to play: checkmate within 6 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 149,
+    "name": "Endgame Duel",
+    "boardWidth": 6,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 1,
+       "col": 1
+      }
+     },
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 4
+      }
+     },
+     {
+      "type": "knight",
+      "color": "white",
+      "location": {
+       "row": 4,
+       "col": 5
+      }
+     },
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 5
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 1
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 4
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 3
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 5,
+       "col": 1
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [
+     {
+      "row": 4,
+      "col": 2
+     },
+     {
+      "row": 6,
+      "col": 3
+     }
+    ],
+    "cells": [
+     {
+      "row": 0,
+      "col": 4,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 1,
+      "col": 4,
+      "type": "CrackedFloor"
+     },
+     {
+      "row": 3,
+      "col": 0,
+      "type": "DecayingBarrier",
+      "counter": 1
+     },
+     {
+      "row": 6,
+      "col": 2,
+      "type": "ArrowTileUp"
+     }
+    ],
+    "duel": true,
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      4,
+      5,
+      2,
+      4
+     ],
+     [
+      4,
+      4,
+      4,
+      5
+     ],
+     [
+      4,
+      5,
+      3,
+      5
+     ],
+     [
+      3,
+      5,
+      2,
+      5
+     ]
+    ],
+    "difficulty": 65,
+    "puzzle": "RPaO5"
+   }
+  },
+  {
+   "id": 18,
+   "date": "2026-12-20",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 76,
+   "name": "Dynamite Duel",
+   "slug": "dynamite_duel",
+   "par": 3,
+   "difficulty": 56,
+   "falling": false,
+   "goal": "checkmate within 5 moves - black defends",
+   "teaser": "White to play: checkmate within 5 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 76,
+    "name": "Dynamite Duel",
+    "boardWidth": 7,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 3,
+    "player": [
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 1,
+       "col": 5
+      }
+     },
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 2,
+       "col": 3
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 4
+      },
+      "home": true
+     },
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 6,
+       "col": 5
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      },
+      "home": true
+     },
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 0
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 4
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 3,
+      "col": 3,
+      "type": "PowderKeg",
+      "fuse": 5
+     }
+    ],
+    "duel": true,
+    "moveLimit": 5,
+    "elements": true,
+    "solution": [
+     [
+      2,
+      3,
+      2,
+      6
+     ],
+     [
+      1,
+      5,
+      3,
+      5
+     ],
+     [
+      3,
+      5,
+      3,
+      6
+     ]
+    ],
+    "difficulty": 56,
+    "puzzle": "IPgyL"
+   }
+  },
+  {
+   "id": 19,
+   "date": "2026-12-21",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 39,
+   "name": "Bulwark",
+   "slug": "bulwark",
+   "par": 4,
+   "difficulty": 62,
+   "falling": false,
+   "goal": "checkmate within 6 moves - black defends",
+   "teaser": "White to play: checkmate within 6 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 39,
+    "name": "Bulwark",
+    "boardWidth": 6,
+    "visibleRows": 7,
+    "totalRows": 7,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 0,
+       "col": 0
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 4
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 3
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 4
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 4
+      }
+     },
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 5
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "cells": [
+     {
+      "row": 3,
+      "col": 0,
+      "type": "Shield"
+     }
+    ],
+    "duel": true,
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      3,
+      0,
+      3,
+      2
+     ],
+     [
+      3,
+      2,
+      0,
+      2
+     ],
+     [
+      0,
+      2,
+      0,
+      5
+     ]
+    ],
+    "difficulty": 62,
+    "puzzle": "BjBte"
+   }
+  },
+  {
+   "id": 20,
+   "date": "2026-12-22",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 75,
+   "name": "Firecracker",
+   "slug": "firecracker",
+   "par": 3,
+   "difficulty": 56,
+   "falling": false,
+   "goal": "checkmate within 5 moves - black defends",
+   "teaser": "White to play: checkmate within 5 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 75,
+    "name": "Firecracker",
+    "boardWidth": 6,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 3,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 2,
+       "col": 3
+      }
+     },
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 2
+      }
+     },
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 4
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 0
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 0
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 5
+      }
+     },
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 0
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [
+     {
+      "row": 1,
+      "col": 4
+     }
+    ],
+    "cells": [
+     {
+      "row": 1,
+      "col": 2,
+      "type": "PowderKeg",
+      "fuse": 4
+     },
+     {
+      "row": 2,
+      "col": 2,
+      "type": "PowderKeg",
+      "fuse": 5
+     },
+     {
+      "row": 5,
+      "col": 2,
+      "type": "PowderKeg",
+      "fuse": 5
+     }
+    ],
+    "duel": true,
+    "moveLimit": 5,
+    "elements": true,
+    "solution": [
+     [
+      2,
+      3,
+      1,
+      3
+     ],
+     [
+      3,
+      4,
+      3,
+      5
+     ],
+     [
+      3,
+      2,
+      3,
+      5
+     ]
+    ],
+    "difficulty": 56,
+    "puzzle": "MZZdi"
+   }
+  },
+  {
+   "id": 21,
+   "date": "2026-12-23",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 50,
+   "name": "Stampede",
+   "slug": "stampede",
+   "par": 4,
+   "difficulty": 62,
+   "falling": false,
+   "goal": "checkmate within 6 moves - black defends",
+   "teaser": "White to play: checkmate within 6 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 50,
+    "name": "Stampede",
+    "boardWidth": 7,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "rook",
+      "color": "white",
+      "location": {
+       "row": 1,
+       "col": 1
+      }
+     },
+     {
+      "type": "knight",
+      "color": "white",
+      "location": {
+       "row": 2,
+       "col": 4
+      }
+     },
+     {
+      "type": "bishop",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 2
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 4
+      }
+     },
+     {
+      "type": "king",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 5
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 4
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 4
+      },
+      "home": true
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 5
+      }
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 4,
+       "col": 6
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [
+     {
+      "row": 4,
+      "col": 2
+     }
+    ],
+    "cells": [
+     {
+      "row": 0,
+      "col": 3,
+      "type": "ArrowTileLeft"
+     },
+     {
+      "row": 0,
+      "col": 5,
+      "type": "ArrowTileRight"
+     }
+    ],
+    "duel": true,
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      1,
+      1,
+      1,
+      4
+     ],
+     [
+      3,
+      2,
+      1,
+      0
+     ],
+     [
+      5,
+      4,
+      4,
+      5
+     ],
+     [
+      1,
+      4,
+      1,
+      2
+     ]
+    ],
+    "difficulty": 62,
+    "puzzle": "Ol4Dx"
+   }
+  },
+  {
+   "id": 22,
+   "date": "2026-12-24",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 106,
+   "name": "Coup",
+   "slug": "coup",
+   "par": 3,
+   "difficulty": 56,
+   "falling": false,
+   "goal": "checkmate within 5 moves - black defends",
+   "teaser": "White to play: checkmate within 5 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 106,
+    "name": "Coup",
+    "boardWidth": 6,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 3,
+    "player": [
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 5
+      }
+     },
+     {
+      "type": "knight",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 4
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 2
+      },
+      "recruit": true
+     },
+     {
+      "type": "rook",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 4
+      },
+      "recruit": true
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 4
+      },
+      "recruit": true,
+      "home": true
+     },
+     {
+      "type": "pawn",
+      "color": "black",
+      "location": {
+       "row": 1,
+       "col": 5
+      },
+      "recruit": true,
+      "home": true
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 3,
+       "col": 2
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "duel": true,
+    "moveLimit": 5,
+    "elements": true,
+    "solution": [
+     [
+      3,
+      5,
+      0,
+      2
+     ],
+     [
+      0,
+      2,
+      0,
+      4
+     ],
+     [
+      0,
+      4,
+      0,
+      5
+     ]
+    ],
+    "difficulty": 56,
+    "puzzle": "HKsz2"
+   }
+  },
+  {
+   "id": 23,
+   "date": "2026-12-25",
+   "world": 6,
+   "worldTitle": "The Living Board",
+   "level": 10,
+   "name": "Fair Fight",
+   "slug": "fair_fight",
+   "par": 4,
+   "difficulty": 61,
+   "falling": false,
+   "goal": "checkmate within 6 moves - black defends",
+   "teaser": "White to play: checkmate within 6 moves - black defends. Can you find it?",
+   "levelJson": {
+    "id": 10,
+    "name": "Fair Fight",
+    "boardWidth": 7,
+    "visibleRows": 6,
+    "totalRows": 6,
+    "fallSpeed": 0.0,
+    "par": 4,
+    "player": [
+     {
+      "type": "knight",
+      "color": "white",
+      "location": {
+       "row": 3,
+       "col": 5
+      }
+     },
+     {
+      "type": "knight",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 1
+      }
+     },
+     {
+      "type": "queen",
+      "color": "white",
+      "location": {
+       "row": 5,
+       "col": 2
+      }
+     }
+    ],
+    "opponent": [
+     {
+      "type": "queen",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 3
+      }
+     },
+     {
+      "type": "king",
+      "color": "black",
+      "location": {
+       "row": 0,
+       "col": 5
+      }
+     },
+     {
+      "type": "knight",
+      "color": "black",
+      "location": {
+       "row": 2,
+       "col": 1
+      }
+     }
+    ],
+    "flags": [],
+    "barrier": [],
+    "duel": true,
+    "moveLimit": 6,
+    "elements": true,
+    "solution": [
+     [
+      5,
+      2,
+      1,
+      6
+     ],
+     [
+      5,
+      1,
+      3,
+      2
+     ],
+     [
+      3,
+      5,
+      2,
+      3
+     ],
+     [
+      3,
+      2,
+      1,
+      1
+     ]
+    ],
+    "difficulty": 61,
+    "puzzle": "g2jQG"
+   }
+  }
+ ]
+}

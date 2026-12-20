@@ -1,0 +1,64 @@
+{
+  "worlds": [
+    {
+      "id": "levels_world_1",
+      "name": "World 1",
+      "file": "assets/worlds/levels_world_1.json",
+      "title": "Chessfall Academy"
+    },
+    {
+      "id": "levels_world_2",
+      "name": "World 2",
+      "file": "assets/worlds/levels_world_2.json",
+      "title": "The Labyrinth"
+    },
+    {
+      "id": "levels_world_3",
+      "name": "World 3",
+      "file": "assets/worlds/levels_world_3.json",
+      "title": "The Clockwork Citadel"
+    },
+    {
+      "id": "levels_world_4",
+      "name": "World 4",
+      "file": "assets/worlds/levels_world_4.json",
+      "title": "The Shifting Maze"
+    },
+    {
+      "id": "levels_world_5",
+      "name": "World 5",
+      "file": "assets/worlds/levels_world_5.json",
+      "title": "The Grandmaster's Gallery"
+    },
+    {
+      "id": "levels_world_6",
+      "name": "World 6",
+      "file": "assets/worlds/levels_world_6.json",
+      "title": "The Living Board"
+    },
+    {
+      "id": "levels_world_7",
+      "name": "World 7",
+      "file": "assets/worlds/levels_world_7.json",
+      "title": "Variant Kingdoms"
+    },
+    {
+      "id": "levels_world_8",
+      "name": "World 8",
+      "file": "assets/worlds/levels_world_8.json",
+      "title": "The Hunt"
+    },
+    {
+      "id": "levels_world_9",
+      "name": "World 9",
+      "file": "assets/worlds/levels_world_9.json",
+      "title": "The Colossi"
+    },
+    {
+      "id": "levels_world_10",
+      "name": "World 10",
+      "file": "assets/worlds/levels_world_10.json",
+      "title": "The Ascension"
+    }
+  ]
+}
